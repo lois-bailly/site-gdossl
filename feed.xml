@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Maison des guides du Dévoluy</title>
+    <link href="https://lois-bailly.github.io/site-gdossl/feed.xml" rel="self" />
+    <link href="https://lois-bailly.github.io/site-gdossl" />
+    <updated>1970-01-01T01:00:00+01:00</updated>
+    <author>
+        <name>Loïs BAILLY</name>
+    </author>
+    <id>https://lois-bailly.github.io/site-gdossl</id>
+
+</feed>
